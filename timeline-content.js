@@ -20,6 +20,14 @@ document.getElementById("timeline-component").innerHTML = `
       </div>
 
       <ol class="timeline-list">
+        <li class="timeline-item event" data-location="Barcelona" data-logo="data/logos/ABIGAIL4D.png">
+          <time datetime="2026-11">Nov. 2026</time>
+          <span class="timeline-marker" aria-hidden="true">◆</span>
+          <div>
+            <strong>ABIGAIL4D plenary meeting · Barcelona</strong>
+            <p>Horizon Europe project</p>
+          </div>
+        </li>
         <li class="timeline-item award" data-location="Malmö, Sweden" data-logo="data/logos/ECCV_2026.png">
           <time datetime="2026-09">Sep. 2026</time>
           <span class="timeline-marker" aria-hidden="true">★</span>
@@ -102,6 +110,14 @@ document.getElementById("timeline-component").innerHTML = `
           <div>
             <strong>Invited speaker at EMAI</strong>
             <p>Erasmus Mundus Joint Master in Artificial Intelligence · UPF · Barcelona · <a href="https://www.upf.edu/web/emai/home/-/asset_publisher/5sY4Fac9VVho/content/giga-visited-the-upf-campus/maximized" target="_blank" rel="noopener">Press</a></p>
+          </div>
+        </li>
+        <li class="timeline-item event" data-location="Barcelona" data-logo="data/logos/PHASE-IV-AI.png">
+          <time datetime="2024-11">Nov. 2024</time>
+          <span class="timeline-marker" aria-hidden="true">◆</span>
+          <div>
+            <strong>PHASE-IV-AI plenary meeting · Barcelona</strong>
+            <p>Horizon Europe project · <a href="https://www.phase4ai-project.eu/?p=1962" target="_blank" rel="noopener">Press</a></p>
           </div>
         </li>
         <li class="timeline-item event" data-location="Barcelona" data-logo="data/logos/CCIA_2024.png">

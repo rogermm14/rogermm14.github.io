@@ -41,6 +41,8 @@ document.getElementById("publications-component").innerHTML = `
     <br>
     <em>WACV</em>, 2027
     <br>
+    <a href="https://aolivtous.github.io/publications/mumins.html">project page</a>
+    /
     <a href="https://arxiv.org/pdf/2609.17169">paper</a>
     /
     <a href="https://github.com/aolivtous/MUMINS">code</a>
@@ -68,7 +70,7 @@ document.getElementById("publications-component").innerHTML = `
     <br>
     <em>BMVC Workshops</em>, 2026
     <br>
-    <a href="https://github.com/multimedia-eurecat/tmp">code</a>
+    <a href="https://github.com/multimedia-eurecat/short-range-ndvi-forecasting">code</a>
     <p></p>
     <p style="margin-bottom: 0;">
     We investigate the transferability of spatiotemporal forecasting architectures to short-range NDVI forecasting using Sentinel-2 and meteorology over crop fields in Catalonia.
