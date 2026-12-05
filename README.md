@@ -23,6 +23,13 @@ order, newest first. For a normal static preview, copy a row without
 - Keep the venue in `<em>Venue</em>` followed by the year, e.g. `<em>CVPR</em>, 2027`.
 - Set `data-tags="Earth Observation;3D Reconstruction"` using semicolons between topics.
   Year, venue, and topic filters update automatically from the rows.
+  Topic options are sorted by matching publication count, with `All` first and
+  `Awards`, `PhD Thesis`, and `1st author` always last, in that order.
+- Include `1st author` in `data-tags` when Roger Marí is the first listed author
+  (including sole-authored entries), e.g. `data-tags="Earth Observation;1st author"`.
+  This is the only tag shown exclusively in the Topic filter, never as a badge on
+  the publication. It works with the Year and Venue filters and their counts.
+  When copying a row, add or remove this tag to match the new author order.
 - For a poster, add its PDF to `data/posters/` and link to its exact filename.
   For animated previews, copy an existing `.paper-media .two` overlay and update
   its media paths and any IDs. `site.js` handles hover automatically; no new

@@ -117,7 +117,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! Sat-bundleadjust v2, 2026 >
-<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;Awards">
+<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;Awards;1st author">
   <td class="paper-media-cell">
     <a href="images/2026_SAT-BAv2_teaser.png">
       <div class="paper-media">
@@ -352,7 +352,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! Latent Diffusion for Conditional Generation of Aerial Imagery, 2025 >
-<tr class="publication-row" data-tags="Generative AI;Earth Observation" onmouseout="mapsLDM_stop()" onmouseover="mapsLDM_start()">
+<tr class="publication-row" data-tags="Generative AI;Earth Observation;1st author" onmouseout="mapsLDM_stop()" onmouseover="mapsLDM_start()">
   <td class="paper-media-cell">
     <a href="images/2025_mapsLDM_teaser.png">
       <div class="paper-media">
@@ -415,7 +415,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! Characterization of Synthetic Lung Nodules in Conditional Latent Diffusion of Chest CT Scans, 2024 >
-<tr class="publication-row" data-tags="Generative AI; Medical Imaging" onmouseout="chestCT2D_stop()" onmouseover="chestCT2D_start()">
+<tr class="publication-row" data-tags="Generative AI; Medical Imaging;1st author" onmouseout="chestCT2D_stop()" onmouseover="chestCT2D_start()">
   <td class="paper-media-cell">
     <a href="images/2024_LDM_chestCT2d_teaser.png">
       <div class="paper-media">
@@ -449,7 +449,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! VaxNeRF Review, 2024 >
-<tr class="publication-row" data-tags="3D Reconstruction;Neural Rendering">
+<tr class="publication-row" data-tags="3D Reconstruction;Neural Rendering;1st author">
   <td class="paper-media-cell">
     <a href="images/2024_VaxNeRF_teaser.png">
       <div class="paper-media">
@@ -566,7 +566,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! EO-NeRF, 2023 >
-<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering" onmouseout="eonerf_stop()" onmouseover="eonerf_start()">
+<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;1st author" onmouseout="eonerf_stop()" onmouseover="eonerf_start()">
   <td class="paper-media-cell">
     <a href="images/2023_EONeRF_after.mp4">
       <div class="paper-media">
@@ -604,7 +604,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! PhD Thesis: Applications of Multi-Image Remote Sensing, 2022 >
-<tr class="publication-row" data-tags="PhD Thesis">
+<tr class="publication-row" data-tags="PhD Thesis;1st author">
   <td class="paper-media-cell">
     <a href="https://hal.science/tel-04143750/">
       <div class="paper-media">
@@ -631,7 +631,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 
 
 <! Disparity Estimation Networks for Remote Sensing, 2022 >
-<tr class="publication-row" data-tags="Earth Observation;Stereovision;3D Reconstruction;Awards">
+<tr class="publication-row" data-tags="Earth Observation;Stereovision;3D Reconstruction;Awards;1st author">
   <td class="paper-media-cell">
     <a href="images/2022_DisparityNets_teaser.png">
       <div class="paper-media">
@@ -667,7 +667,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 
 
 <! SatNeRF, 2022 >
-<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering">
+<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;1st author">
   <td class="paper-media-cell">
     <a href="images/2022_SatNeRF_teaser2.png">
       <div class="paper-media">
@@ -699,7 +699,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! L1B+, 2022 >
-<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction" onmouseout="l1bplus_stop()" onmouseover="l1bplus_start()">
+<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;1st author" onmouseout="l1bplus_stop()" onmouseover="l1bplus_start()">
   <td class="paper-media-cell">
     <a href="images/2022_L1B+_teaser.png">
       <div class="paper-media">
@@ -730,7 +730,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! Bundle Adjustment for RPCs, 2021 >
-<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction">
+<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;1st author">
   <td class="paper-media-cell">
     <a href="images/2021_BAipol_teaser.png">
       <div class="paper-media">
@@ -762,7 +762,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! Stockpile Volume Estimation from SkySat Time Series, 2021 >
-<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction" onmouseout="stockpile_stop()" onmouseover="stockpile_start()">
+<tr class="publication-row" data-tags="Earth Observation;Change Detection;Camera Calibration;Stereovision;3D Reconstruction;1st author" onmouseout="stockpile_stop()" onmouseover="stockpile_start()">
   <td class="paper-media-cell">
     <a href="images/2021_stockpile_before.png">
       <div class="paper-media">
@@ -823,7 +823,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! To Bundle Adjust or Not, 2019 >
-<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction">
+<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;1st author">
   <td class="paper-media-cell">
     <a href="images/2019_ToBAorNot_teaser.png">
       <div class="paper-media">

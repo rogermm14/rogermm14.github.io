@@ -136,6 +136,7 @@
     const venueOptions = root.querySelector('#venue-options');
     const resetButton = root.querySelector('.filter-reset');
     const selections = { year: 'all', topic: 'all', venue: 'all' };
+    const trailingTopics = ['Awards', 'PhD Thesis', '1st author'];
     if (!publicationRows.length || !yearOptions || !topicOptions || !venueOptions || !resetButton) return;
 
     function getRowTags(row) {
@@ -201,7 +202,8 @@
 
         const container = document.createElement('div');
         container.className = 'paper-tags';
-        getRowTags(row).forEach((tag) => {
+        // Authorship is available in the topic filter but is not a paper badge.
+        getRowTags(row).filter((tag) => tag !== '1st author').forEach((tag) => {
           const button = document.createElement('button');
           button.className = 'paper-tag';
           button.type = 'button';
@@ -252,6 +254,11 @@
           options.sort((a, b) => {
             if (a.dataset.value === 'all') return -1;
             if (b.dataset.value === 'all') return 1;
+            if (type === 'topic') {
+              const aPosition = trailingTopics.indexOf(a.dataset.value);
+              const bPosition = trailingTopics.indexOf(b.dataset.value);
+              if (aPosition !== bPosition) return aPosition - bPosition;
+            }
             const countDifference = Number(b.dataset.count) - Number(a.dataset.count);
             return countDifference || a.dataset.label.localeCompare(b.dataset.label);
           });
