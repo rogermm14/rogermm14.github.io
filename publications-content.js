@@ -25,8 +25,42 @@ document.getElementById("publications-component").innerHTML = `
        </td>
      </tr>
 
+<! VGGT-Δ, 2027 >
+<tr class="publication-row" data-tags="Change Detection;3D Reconstruction;Scene Understanding;" onmouseout="vggtdelta_stop()" onmouseover="vggtdelta_start()">
+  <td class="paper-media-cell">
+    <a href="images/2027_VGGTDelta_after.mp4">
+      <div class="paper-media">
+        <img src="images/2027_VGGTDelta_before.png" alt="VGGTDelta before">
+        <div class="two" id="vggtdelta_image">
+          <video muted autoplay loop playsinline>
+            <source src="images/2027_VGGTDelta_after.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+    </a>
+  </td>
+  <td class="paper-info-cell">
+    <papertitle>VGGT-Δ: 3D Change Detection Made Easy</papertitle>
+    <br>
+    Elías Masquil, <strong>Roger Marí</strong>, Luca Savant Aira, Thibaud Ehret, Nicolás Violante, Pablo Musé, Gabriele Facciolo
+    <br>
+    <em>Preprint</em>, 2027
+    <br>
+    <a href="https://centreborelli.github.io/vggt-delta/">project page</a>
+    /
+    <a href="https://arxiv.org/pdf/2612.12912">paper</a>
+    <p></p>
+    <p style="margin-bottom: 0;">
+      VGGT-Δ leverages the geometry and visual representations of a frozen <a href="https://vggt-omega.github.io/">VGGT-Ω</a> backbone for 2D and 3D change detection from unposed RGB image pairs. Training is restricted to lightweight feature adapters and a DPT decoder.
+    </p>
+
+  </td>
+</tr>
+
+
 <! MUMINS, 2027 >
-<tr class="publication-row" data-tags="Generative AI;Medical Imaging">
+<tr class="publication-row" data-tags="Generative AI;Medical Imaging;Spatiotemporal Modeling">
   <td class="paper-media-cell">
     <a href="images/2027_MUMINS_teaser.png">
       <div class="paper-media">
@@ -55,7 +89,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! NDVI prediction, 2026 >
-<tr class="publication-row" data-tags="Earth Observation">
+<tr class="publication-row" data-tags="Earth Observation;Spatiotemporal Modeling">
   <td class="paper-media-cell">
     <a href="images/2026_NDVIpred_teaser.png">
       <div class="paper-media">
@@ -322,7 +356,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! S-EO Dataset: Geometry-Aware Shadow Detection, 2025 >
-<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering">
+<tr class="publication-row" data-tags="Earth Observation;Scene Understanding;3D Reconstruction;Neural Rendering">
   <td class="paper-media-cell">
     <a href="images/2025_ShadowDataset_teaser.png">
       <div class="paper-media">
@@ -526,7 +560,7 @@ We analyze how well the model controls lung nodule placement and characteristics
     <a href="https://doi.org/10.1109/IGARSS53475.2024.10641439">doi: 10.1109/IGARSS53475.2024.10641439</a>
     <p></p>
     <p>
-      EO-NeRF is extended to handle high-res panchromatic (PAN) and low-res multispectral (MS) inputs, removing the need for separate pansharpening. The resulting model can render pansharpened image surrogates with high-res color information for each input viewpoint.
+      <a href="https://rogermm14.github.io/eonerf/">EO-NeRF</a>  is extended to handle high-res panchromatic (PAN) and low-res multispectral (MS) inputs, removing the need for separate pansharpening. The resulting model can render pansharpened image surrogates with high-res color information for each input viewpoint.
     </p>
   </td>
 </tr>
@@ -566,7 +600,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! EO-NeRF, 2023 >
-<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;1st author" onmouseout="eonerf_stop()" onmouseover="eonerf_start()">
+<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;Scene Understanding;Spatiotemporal Modeling;1st author" onmouseout="eonerf_stop()" onmouseover="eonerf_start()">
   <td class="paper-media-cell">
     <a href="images/2023_EONeRF_after.mp4">
       <div class="paper-media">
@@ -667,7 +701,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 
 
 <! SatNeRF, 2022 >
-<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;1st author">
+<tr class="publication-row" data-tags="Earth Observation;3D Reconstruction;Neural Rendering;Scene Understanding;Spatiotemporal Modeling;1st author">
   <td class="paper-media-cell">
     <a href="images/2022_SatNeRF_teaser2.png">
       <div class="paper-media">
@@ -762,7 +796,7 @@ We analyze how well the model controls lung nodule placement and characteristics
 </tr>
 
 <! Stockpile Volume Estimation from SkySat Time Series, 2021 >
-<tr class="publication-row" data-tags="Earth Observation;Change Detection;Camera Calibration;Stereovision;3D Reconstruction;1st author" onmouseout="stockpile_stop()" onmouseover="stockpile_start()">
+<tr class="publication-row" data-tags="Earth Observation;Change Detection;Scene Understanding;Spatiotemporal Modeling;Camera Calibration;Stereovision;3D Reconstruction;1st author" onmouseout="stockpile_stop()" onmouseover="stockpile_start()">
   <td class="paper-media-cell">
     <a href="images/2021_stockpile_before.png">
       <div class="paper-media">
