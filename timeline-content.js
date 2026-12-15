@@ -20,6 +20,14 @@ document.getElementById("timeline-component").innerHTML = `
       </div>
 
       <ol class="timeline-list">
+        <li class="timeline-item event" data-location="Barcelona" data-logo="data/logos/AinaHack_2026.png">
+          <time datetime="2026-12">Dec. 2026</time>
+          <span class="timeline-marker" aria-hidden="true">◆</span>
+          <div>
+            <strong>Technical mentor at Aina Hack · Barcelona</strong>
+            <p>24-hour hackathon on AI technologies for the Catalan language · <a href="https://eurecat.org/calendari/aina-hack-2026/" target="_blank" rel="noopener">Press</a></p>
+          </div>
+        </li>
         <li class="timeline-item event" data-location="Barcelona" data-logo="data/logos/ABIGAIL4D.png">
           <time datetime="2026-11">Nov. 2026</time>
           <span class="timeline-marker" aria-hidden="true">◆</span>

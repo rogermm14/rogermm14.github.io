@@ -58,6 +58,35 @@ document.getElementById("publications-component").innerHTML = `
   </td>
 </tr>
 
+<! ShinySDF, 2027 >
+<tr class="publication-row" data-tags="3D Reconstruction;Scene Understanding;Neural Rendering">
+  <td class="paper-media-cell">
+    <a href="images/2027_ShinySDF_teaser.mp4">
+      <div class="paper-media">
+        <video muted autoplay loop playsinline>
+          <source src="images/2027_ShinySDF_teaser.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </a>
+  </td>
+  <td class="paper-info-cell">
+    <papertitle>ShinySDF: Neural Surface Rendering for Anisotropic Reflectance</papertitle>
+    <br>
+    Albert Barreiro, <strong>Roger Marí</strong>, Rafael Redondo, Gloria Haro, Carles Bosch
+    <br>
+    <em>Preprint</em>, 2027
+    <br>
+    <a href="https://multimedia-eurecat.github.io/ShinySDF/">project page</a>
+    /
+    <a href="https://arxiv.org/pdf/2612.22592">paper</a>
+    <p></p>
+    <p style="margin-bottom: 0;">
+      ShinySDF extends <a href="https://multimedia-eurecat.github.io/ShinyNeRF/">ShinyNeRF</a> to surface-based neural rendering using coarse-to-fine signed distance functions, improving geometric accuracy and normal estimation while preserving realistic anisotropic reflections and interpretable material editing.
+    </p>
+
+  </td>
+</tr>
 
 <! MUMINS, 2027 >
 <tr class="publication-row" data-tags="Generative AI;Medical Imaging;Spatiotemporal Modeling">
@@ -317,7 +346,7 @@ document.getElementById("publications-component").innerHTML = `
 </tr>
 
 <! ShinyNeRF, 2026 >
-<tr class="publication-row" data-tags="3D Reconstruction;Neural Rendering;Awards" onmouseout="shinynerf_stop()" onmouseover="shinynerf_start()">
+<tr class="publication-row" data-tags="3D Reconstruction;Scene Understanding;Neural Rendering;Awards" onmouseout="shinynerf_stop()" onmouseover="shinynerf_start()">
   <td class="paper-media-cell">
     <a href="images/2026_ShinyNeRF_after.mp4">
       <div class="paper-media">
