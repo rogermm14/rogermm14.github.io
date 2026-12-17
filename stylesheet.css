@@ -874,20 +874,16 @@ body {
 .paper-media {
   position: relative;
   width: 160px;
-  height: 160px;
+  height: auto;
+  max-height: var(--paper-media-max-height, none);
   overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
 }
 
 .paper-media img,
 .paper-media video {
-  position: absolute;
-  top: 0;
-  left: 0;
+  position: relative;
   width: 160px;
-  height: 160px;
+  height: auto;
   object-fit: contain;
   display: block;
 }
@@ -895,9 +891,19 @@ body {
 .paper-media .two {
   position: absolute;
   top: 0;
+  bottom: 0;
   left: 0;
   width: 160px;
-  height: 160px;
+  height: auto;
   opacity: 0;
   transition: opacity 0.2s ease;
+}
+
+.paper-media .two img,
+.paper-media .two video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
 }

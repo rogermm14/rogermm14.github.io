@@ -25,6 +25,61 @@ document.getElementById("publications-component").innerHTML = `
        </td>
      </tr>
 
+<! ShinySDF, 2027 >
+<tr class="publication-row" data-tags="3D Reconstruction;Scene Understanding;Neural Rendering">
+  <td class="paper-media-cell">
+    <a href="images/2027_ShinySDF_teaser.mp4">
+      <div class="paper-media">
+        <video muted autoplay loop playsinline>
+          <source src="images/2027_ShinySDF_teaser.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </a>
+  </td>
+  <td class="paper-info-cell">
+    <papertitle>ShinySDF: Neural Surface Rendering for Anisotropic Reflectance</papertitle>
+    <br>
+    Albert Barreiro, <strong>Roger Marí</strong>, Rafael Redondo, Gloria Haro, Carles Bosch
+    <br>
+    <em>Preprint</em>, 2027
+    <br>
+    <a href="https://multimedia-eurecat.github.io/ShinySDF/">project page</a>
+    /
+    <a href="https://arxiv.org/pdf/2612.22592">paper</a>
+    <p></p>
+    <p style="margin-bottom: 0;">
+      ShinySDF extends <a href="https://multimedia-eurecat.github.io/ShinyNeRF/">ShinyNeRF</a> to surface-based neural rendering using coarse-to-fine signed distance functions, improving geometric accuracy and normal estimation while preserving realistic anisotropic reflections and interpretable material editing.
+    </p>
+
+  </td>
+</tr>
+
+<! Product-level bundle adjustment, 2027 >
+<tr class="publication-row" data-tags="Earth Observation;Camera Calibration;Stereovision;3D Reconstruction;">
+  <td class="paper-media-cell">
+    <a href="images/2027_SAT-BAv3_teaser.png">
+      <div class="paper-media">
+        <img src="images/2027_SAT-BAv3_teaser.png" alt="SAT-BA v3 teaser">
+      </div>
+    </a>
+  </td>
+  <td class="paper-info-cell">
+    <papertitle>Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery</papertitle>
+    <br>
+    Xavier Bou, <strong>Roger Marí</strong>, Gabriele Facciolo, Thibaud Ehret
+    <br>
+    <em>Preprint</em>, 2027
+    <br>
+    <a href="https://arxiv.org/pdf/2612.24485">paper</a>
+    <p></p>
+    <p style="margin-bottom: 0;">
+    Sat-bundleadjust v3. RPC camera model correction for large satellite images made efficient. We combine local bundle adjustment solutions at sparse spatial locations, achieving comparable geometric accuracy to dense spatial refinement while being 2.5x faster.
+    </p>
+
+  </td>
+</tr>
+
 <! VGGT-Δ, 2027 >
 <tr class="publication-row" data-tags="Change Detection;3D Reconstruction;Scene Understanding;" onmouseout="vggtdelta_stop()" onmouseover="vggtdelta_start()">
   <td class="paper-media-cell">
@@ -53,36 +108,6 @@ document.getElementById("publications-component").innerHTML = `
     <p></p>
     <p style="margin-bottom: 0;">
       VGGT-Δ leverages the geometry and visual representations of a frozen <a href="https://vggt-omega.github.io/">VGGT-Ω</a> backbone for 2D and 3D change detection from unposed RGB image pairs. Training is restricted to lightweight feature adapters and a DPT decoder.
-    </p>
-
-  </td>
-</tr>
-
-<! ShinySDF, 2027 >
-<tr class="publication-row" data-tags="3D Reconstruction;Scene Understanding;Neural Rendering">
-  <td class="paper-media-cell">
-    <a href="images/2027_ShinySDF_teaser.mp4">
-      <div class="paper-media">
-        <video muted autoplay loop playsinline>
-          <source src="images/2027_ShinySDF_teaser.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
-      </div>
-    </a>
-  </td>
-  <td class="paper-info-cell">
-    <papertitle>ShinySDF: Neural Surface Rendering for Anisotropic Reflectance</papertitle>
-    <br>
-    Albert Barreiro, <strong>Roger Marí</strong>, Rafael Redondo, Gloria Haro, Carles Bosch
-    <br>
-    <em>Preprint</em>, 2027
-    <br>
-    <a href="https://multimedia-eurecat.github.io/ShinySDF/">project page</a>
-    /
-    <a href="https://arxiv.org/pdf/2612.22592">paper</a>
-    <p></p>
-    <p style="margin-bottom: 0;">
-      ShinySDF extends <a href="https://multimedia-eurecat.github.io/ShinyNeRF/">ShinyNeRF</a> to surface-based neural rendering using coarse-to-fine signed distance functions, improving geometric accuracy and normal estimation while preserving realistic anisotropic reflections and interpretable material editing.
     </p>
 
   </td>

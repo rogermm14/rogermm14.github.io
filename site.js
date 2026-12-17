@@ -303,6 +303,32 @@
 
     buildPaperTags();
 
+    function updatePaperMediaHeightCaps() {
+      publicationRows.forEach((row) => {
+        const infoCell = row.querySelector('.paper-info-cell');
+        const media = row.querySelector('.paper-media');
+        if (!infoCell || !media) return;
+
+        const textRange = document.createRange();
+        textRange.selectNodeContents(infoCell);
+        const textHeight = Math.ceil(textRange.getBoundingClientRect().height);
+        if (textHeight > 0) media.style.setProperty('--paper-media-max-height', textHeight + 'px');
+      });
+    }
+
+    updatePaperMediaHeightCaps();
+    window.addEventListener('resize', updatePaperMediaHeightCaps, { passive: true });
+    if ('ResizeObserver' in window) {
+      const infoCellObserver = new ResizeObserver(updatePaperMediaHeightCaps);
+      publicationRows.forEach((row) => {
+        const infoCell = row.querySelector('.paper-info-cell');
+        if (infoCell) infoCellObserver.observe(infoCell);
+      });
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(updatePaperMediaHeightCaps);
+    }
+
     root.querySelectorAll('.paper-tag').forEach((tag) => {
       tag.addEventListener('click', function () {
         selections.topic = tag.dataset.filter;
